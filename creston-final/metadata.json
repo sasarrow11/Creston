@@ -1,0 +1,6 @@
+{
+  "name": "Creston Living",
+  "description": "A minimalist luxury real estate portal for Creston Living, showcasing handpicked residential and commercial properties with fluid kinematics and bespoke typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
